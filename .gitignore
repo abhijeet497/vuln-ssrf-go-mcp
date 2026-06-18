@@ -1,0 +1,2 @@
+cve-target-go-*
+*.test
